@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ametium",
+  "version": "v1-26.2",
+  "name": "Ametium",
+  "description": "Advanced utility client",
+  "authors": ["ItsDarexMC"],
+  "license": "MIT",
+  "icon": "assets/ametium/textures/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.ametium.Ametium"]
+  },
+  "mixins": ["ametium.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
