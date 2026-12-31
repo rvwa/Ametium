@@ -8,14 +8,8 @@ import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent
 import net.minecraft.world.inventory.tooltip.TooltipComponent;
 import net.minecraft.world.item.ItemStack;
 
-public record ContainerTooltip() implements TooltipComponent, ClientTooltipComponent {
-   private final List l;
-   private final int V;
+public record ContainerTooltip(List l, int V) implements TooltipComponent, ClientTooltipComponent {
 
-   public ContainerTooltip(List var1, int var2) {
-      this.l = var1;
-      this.V = var2;
-   }
 
    public int getWidth(Font var1) {
       return 168;

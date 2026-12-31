@@ -4,16 +4,8 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
-public record ItemFilter() {
-   private final Item vv;
-   private final String xe;
-   private final int hf;
+public record ItemFilter(Item vv, String xe, int hf) {
 
-   ItemFilter(Item var1, String var2, int var3) {
-      this.vv = var1;
-      this.xe = var2;
-      this.hf = var3;
-   }
 
    boolean a(ItemStack var1) {
       return !var1.isEmpty() && var1.is(this.vv) ? this.xe == null || this.xe.equals(InvenManagerModule.h(var1)) : false;

@@ -4,12 +4,8 @@ import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.nio.ByteBuffer;
 
-public record WindowsIpcConnection() implements IpcConnection {
-   private final RandomAccessFile hr;
+public record WindowsIpcConnection(RandomAccessFile hr) implements IpcConnection {
 
-   WindowsIpcConnection(RandomAccessFile var1) {
-      this.hr = var1;
-   }
 
    @Override
    public void D(ByteBuffer var1) throws IOException {

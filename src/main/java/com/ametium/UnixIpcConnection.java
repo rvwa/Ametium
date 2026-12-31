@@ -4,12 +4,8 @@ import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.channels.SocketChannel;
 
-public record UnixIpcConnection() implements IpcConnection {
-   private final SocketChannel k;
+public record UnixIpcConnection(SocketChannel k) implements IpcConnection {
 
-   UnixIpcConnection(SocketChannel var1) {
-      this.k = var1;
-   }
 
    @Override
    public void D(ByteBuffer var1) throws IOException {

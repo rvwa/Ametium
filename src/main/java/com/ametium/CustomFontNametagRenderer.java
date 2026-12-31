@@ -11,12 +11,8 @@ import net.minecraft.client.renderer.SubmitNodeStorage;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 
-public record CustomFontNametagRenderer() implements NametagTextRenderer {
-   private final CustomFont rv;
+public record CustomFontNametagRenderer(CustomFont rv) implements NametagTextRenderer {
 
-   CustomFontNametagRenderer(CustomFont var1) {
-      this.rv = var1;
-   }
 
    private static float M(float var0) {
       return Mth.clamp((float)Math.ceil(var0 * 2.0F) / 2.0F, 1.0F, 8.0F);
